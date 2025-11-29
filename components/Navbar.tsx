@@ -37,6 +37,12 @@ export default function Navbar() {
                             >
                                 Asignaciones
                             </Link>
+                            <Link
+                                href="/accounts"
+                                className="inline-flex items-center border-b-2 border-transparent px-1 pt-1 text-sm font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700 dark:text-gray-400 dark:hover:border-gray-700 dark:hover:text-gray-300"
+                            >
+                                Cuentas
+                            </Link>
                         </div>
                     </div>
                 </div>
